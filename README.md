@@ -1,24 +1,18 @@
-# Manish Sharma
+<h1 align="center">Manish Sharma</h1>
+<p align="center"><strong>Cloud & DevOps Engineer</strong> &nbsp;·&nbsp; AWS & Azure</p>
+<p align="center"><a href="https://www.linkedin.com/in/manish-g0u74m/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://manish-g0u74m.github.io/Portfolio">Portfolio</a></p>
 
-**Cloud & DevOps Engineer · AWS & Azure**
+I work on the path from a code change to a running service. I review Terraform plans, automate deployments and troubleshoot production workloads. When an ECS release stalls, I trace the failure through service events, load balancer health checks and application logs.
 
-I build and operate cloud infrastructure across development, staging and production. I use Terraform to keep environment changes reviewable and Python to automate routine operations.
+### Selected engineering projects
 
-## What I work on
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [Amazon EKS infrastructure](https://github.com/manish-g0u74m/terraform-eks-cluster) | Provisions a VPC, Kubernetes cluster and managed node group together. | Terraform · AWS |
+| [Jenkins shared library](https://github.com/manish-g0u74m/Jenkins-Shared-Libraries) | Moves common pipeline steps into reusable Groovy functions so teams can keep Jenkinsfiles short. | Jenkins · Groovy |
+| [WordPress on Kubernetes](https://github.com/manish-g0u74m/Wordpress-On-K8s) | Runs WordPress and MySQL as separate deployments with persistent storage and internal services. | Kubernetes · MySQL |
 
-- **Infrastructure** — Manage AWS resources with Terraform, review plans for configuration drift and roll out changes across environments.
-- **Deployments** — Build CI/CD pipelines with Jenkins and Azure DevOps, deploy Docker workloads to Amazon ECS and troubleshoot failed releases.
-- **Reliability** — Configure CloudWatch alarms for load balancers, EC2 instances and ECS services. Investigate failures using application logs and service events.
-- **Access management** — Set up IAM authentication for Amazon RDS for PostgreSQL and manage database permissions through roles.
+### Certifications
 
-## Featured project
-
-[**AWS Command Executor**](https://github.com/manish-g0u74m/AWS-Command-Executor) · Python  
-A prompt-based tool for managing EC2 instances, creating security groups and key pairs, and checking AWS service costs.
-
-## Certifications
-
-**Microsoft** · DevOps Engineer Expert · Azure Administrator Associate · Azure Fundamentals  
-**Red Hat** · Red Hat Certified Engineer (RHCE) · Red Hat Certified System Administrator (RHCSA)
-
-[LinkedIn](https://www.linkedin.com/in/manish-g0u74m/) · [Portfolio](https://manish-g0u74m.github.io/Portfolio)
+**Microsoft** &nbsp; DevOps Engineer Expert · Azure Administrator Associate · Azure Fundamentals  
+**Red Hat** &nbsp; Certified Engineer (RHCE) · Certified System Administrator (RHCSA)
